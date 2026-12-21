@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sud_white_demo_page_link">Lien du jeu</string>
+    <string name="sud_white_demo_page_embedded">Afficher dans la vue hôte</string>
+    <string name="sud_white_demo_page_custom">Utiliser la capsule de démo</string>
+    <string name="sud_white_demo_page_load">Charger le jeu</string>
+    <string name="sud_white_demo_page_more">Démo · Plus</string>
+    <string name="sud_white_demo_page_close">Fermer</string>
+    <string name="sud_white_demo_page_more_title">Menu de démo</string>
+    <string name="sud_white_demo_page_game">ID du jeu %1$s</string>
+    <string name="sud_white_demo_page_required">Saisissez le lien du jeu</string>
+    <string name="sud_white_demo_page_ready">Prêt</string>
+    <string name="sud_white_demo_page_wait">Chargement…</string>
+    <string name="sud_white_demo_page_running">Jeu en cours</string>
+    <string name="sud_white_demo_page_closed">Jeu fermé</string>
+    <string name="sud_white_demo_page_error">Erreur %1$d</string>
+    <string name="sud_white_demo_page_ids_hint">ID de jeux séparés par des virgules</string>
+    <string name="sud_white_demo_page_prefetch">Précharger les jeux</string>
+    <string name="sud_white_demo_page_prefetch_called">%2$s · Préchargement demandé (%1$d)</string>
+    <string name="sud_white_demo_page_preload">Lien de préchargement envoyé</string>
+    <string name="sud_white_demo_page_logout">Se déconnecter</string>
+    <string name="sud_white_demo_page_example">Lancer le jeu de démonstration</string>
+    <string name="sud_white_demo_page_monitor">Suivi du jeu</string>
+    <string name="sud_white_demo_page_performance">Suivi des performances</string>
+    <string name="sud_white_demo_page_events">Journal des événements</string>
+    <string name="sud_white_demo_page_code_failed">Code de connexion indisponible · %1$s (%2$d). Relancez le jeu.</string>
+</resources>

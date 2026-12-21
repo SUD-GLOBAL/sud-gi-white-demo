@@ -1,33 +1,20 @@
 package global.sud.gi.white.demo;
 
 import android.app.Application;
-import android.util.Log;
+import global.sud.gi.white.demohost.SUDGIWhiteDemoHost;
 
-import androidx.annotation.NonNull;
-import androidx.annotation.Nullable;
-
-import global.sud.gi.white.api.SUDGIWhite;
-import global.sud.gi.white.api.callback.SUDGIWhiteCallback;
-import global.sud.gi.white.api.model.SUDGIWhiteError;
-
-/** 入口等待 White 初始化，页面及业务流程由 White 提供。 */
-public final class SUDWhiteDemoApplication extends Application {
-    private static final String TAG = "SUDWhiteDemo";
+/** 外发示例的取码与 SDK 均使用正式环境。替换授权源时保留宿主回调。 */
+public class SUDWhiteDemoApplication extends Application {
+    private static final String PRO_ENDPOINT = "https://cn-app.sudbiz.cloud";
+    private static final String CHANNEL = "whitedemo";
+    private static final String SAMPLE_GAME = "2112838196121112577";
+    private static final boolean ACCEPT_EXTERNAL_LINKS = false;
+    private static final boolean CHANNEL_VERIFIES_IDENTITY = false;
 
     @Override
     public void onCreate() {
         super.onCreate();
-        SUDGIWhite.initialize(this, BuildConfig.SUD_WHITE_DEMO_APP_ID, BuildConfig.SUD_WHITE_DEMO_APP_KEY,
-            new SUDGIWhiteCallback<Void>() {
-                @Override
-                public void onSuccess(@Nullable Void value) {
-                    Log.i(TAG, "White initialized");
-                }
-
-                @Override
-                public void onFailure(@NonNull SUDGIWhiteError error) {
-                    Log.e(TAG, "White initialization failed: " + error.getCode());
-                }
-            });
+        SUDGIWhiteDemoHost.install(this, PRO_ENDPOINT, CHANNEL, SAMPLE_GAME, null,
+            ACCEPT_EXTERNAL_LINKS, CHANNEL_VERIFIES_IDENTITY, BuildConfig.SUD_DEMO_FULL_KIT);
     }
 }

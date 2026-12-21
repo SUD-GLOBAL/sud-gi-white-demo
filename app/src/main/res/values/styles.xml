@@ -5,10 +5,4 @@
         parent="Theme.AppCompat.Light.NoActionBar">
         <item name="android:windowBackground">@android:color/white</item>
     </style>
-    <style
-        name="sud_white_demo_starting_theme"
-        parent="Theme.SplashScreen">
-        <item name="windowSplashScreenBackground">@android:color/white</item>
-        <item name="postSplashScreenTheme">@style/sud_white_demo_theme</item>
-    </style>
 </resources>

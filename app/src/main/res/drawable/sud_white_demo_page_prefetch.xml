@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?android:attr/colorControlHighlight">
+    <item>
+        <selector>
+            <item
+                android:state_enabled="false"
+                android:drawable="@color/sud_white_demo_page_muted" />
+            <item android:drawable="@color/sud_white_demo_page_ink" />
+        </selector>
+    </item>
+</ripple>

@@ -10,16 +10,16 @@
         android:allowBackup="false"
         android:fullBackupContent="false"
         android:dataExtractionRules="@xml/sud_white_demo_data_extraction_rules"
-        android:icon="@drawable/sud_white_demo_ic_launcher"
+        android:icon="@drawable/sud_white_demo_page_launcher"
         android:supportsRtl="true"
         android:label="@string/sud_white_demo_app_name"
         android:theme="@style/sud_white_demo_theme"
         tools:replace="android:allowBackup,android:label">
         <activity
-            android:name="global.sud.gi.white.core.entry.SUDGIWhiteHomeEntryActivity"
+            android:name="global.sud.features.whitedemo.SUDWhiteDemoActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout"
             android:exported="true"
-            android:theme="@style/sud_white_demo_starting_theme"
-            tools:replace="android:exported,android:theme">
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />

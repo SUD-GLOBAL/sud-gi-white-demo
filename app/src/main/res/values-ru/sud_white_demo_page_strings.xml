@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sud_white_demo_page_link">Ссылка на игру</string>
+    <string name="sud_white_demo_page_embedded">Встроить в экран приложения</string>
+    <string name="sud_white_demo_page_custom">Использовать капсулу демо</string>
+    <string name="sud_white_demo_page_load">Загрузить игру</string>
+    <string name="sud_white_demo_page_more">Демо · Ещё</string>
+    <string name="sud_white_demo_page_close">Закрыть</string>
+    <string name="sud_white_demo_page_more_title">Меню демо</string>
+    <string name="sud_white_demo_page_game">ID игры %1$s</string>
+    <string name="sud_white_demo_page_required">Введите ссылку на игру</string>
+    <string name="sud_white_demo_page_ready">Готово</string>
+    <string name="sud_white_demo_page_wait">Загрузка…</string>
+    <string name="sud_white_demo_page_running">Игра запущена</string>
+    <string name="sud_white_demo_page_closed">Игра закрыта</string>
+    <string name="sud_white_demo_page_error">Ошибка %1$d</string>
+    <string name="sud_white_demo_page_ids_hint">ID игр через запятую</string>
+    <string name="sud_white_demo_page_prefetch">Предзагрузить игры</string>
+    <string name="sud_white_demo_page_prefetch_called">%2$s · Отправлен запрос на предзагрузку (%1$d)</string>
+    <string name="sud_white_demo_page_preload">Ссылка на предзагрузку отправлена</string>
+    <string name="sud_white_demo_page_logout">Выйти</string>
+    <string name="sud_white_demo_page_example">Запустить демоигру</string>
+    <string name="sud_white_demo_page_monitor">Мониторинг игры</string>
+    <string name="sud_white_demo_page_performance">Мониторинг производительности</string>
+    <string name="sud_white_demo_page_events">Журнал событий</string>
+    <string name="sud_white_demo_page_code_failed">Не удалось получить код входа · %1$s (%2$d). Нажмите на игру ещё раз.</string>
+</resources>

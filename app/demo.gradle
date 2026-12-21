@@ -1,10 +1,4 @@
-import groovy.json.JsonOutput
-
-def demoConfig = new Properties()
-def localConfig = file('demo.local.properties')
-if (localConfig.isFile()) {
-    localConfig.withReader('UTF-8') { demoConfig.load(it) }
-}
+def fullKit = false
 
 android {
     namespace = 'global.sud.gi.white.demo'
@@ -13,8 +7,7 @@ android {
         versionCode = 1
         versionName = '1.0.0'
         manifestPlaceholders['SUDGIWhiteApp'] = 'whitedemo'
-        buildConfigField('String', 'SUD_WHITE_DEMO_APP_ID', JsonOutput.toJson(demoConfig.getProperty('appId', '')))
-        buildConfigField('String', 'SUD_WHITE_DEMO_APP_KEY', JsonOutput.toJson(demoConfig.getProperty('appKey', '')))
+        buildConfigField 'boolean', 'SUD_DEMO_FULL_KIT', fullKit.toString()
     }
     buildFeatures {
         buildConfig = true

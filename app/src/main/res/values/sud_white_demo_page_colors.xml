@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sud_white_demo_page_canvas">#F5F7FB</color>
+    <color name="sud_white_demo_page_ink">#182339</color>
+    <color name="sud_white_demo_page_muted">#596982</color>
+    <color name="sud_white_demo_page_accent">#1255BD</color>
+</resources>

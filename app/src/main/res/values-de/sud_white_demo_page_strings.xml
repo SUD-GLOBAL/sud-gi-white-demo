@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sud_white_demo_page_link">Spiellink</string>
+    <string name="sud_white_demo_page_embedded">Im Host-View anzeigen</string>
+    <string name="sud_white_demo_page_custom">Demo-Kapsel verwenden</string>
+    <string name="sud_white_demo_page_load">Spiel laden</string>
+    <string name="sud_white_demo_page_more">Demo · Mehr</string>
+    <string name="sud_white_demo_page_close">Schließen</string>
+    <string name="sud_white_demo_page_more_title">Demo-Menü</string>
+    <string name="sud_white_demo_page_game">Spiel-ID %1$s</string>
+    <string name="sud_white_demo_page_required">Spiellink eingeben</string>
+    <string name="sud_white_demo_page_ready">Bereit</string>
+    <string name="sud_white_demo_page_wait">Wird geladen…</string>
+    <string name="sud_white_demo_page_running">Spiel läuft</string>
+    <string name="sud_white_demo_page_closed">Spiel geschlossen</string>
+    <string name="sud_white_demo_page_error">Fehler %1$d</string>
+    <string name="sud_white_demo_page_ids_hint">Spiel-IDs durch Kommas trennen</string>
+    <string name="sud_white_demo_page_prefetch">Spiele vorladen</string>
+    <string name="sud_white_demo_page_prefetch_called">%2$s · Vorladen angefordert (%1$d)</string>
+    <string name="sud_white_demo_page_preload">Link zum Vorladen gesendet</string>
+    <string name="sud_white_demo_page_logout">Abmelden</string>
+    <string name="sud_white_demo_page_example">Beispielspiel starten</string>
+    <string name="sud_white_demo_page_monitor">Spielüberwachung</string>
+    <string name="sud_white_demo_page_performance">Leistungsüberwachung</string>
+    <string name="sud_white_demo_page_events">Ereignisprotokoll</string>
+    <string name="sud_white_demo_page_code_failed">Anmeldecode nicht verfügbar · %1$s (%2$d). Zum Wiederholen erneut spielen.</string>
+</resources>

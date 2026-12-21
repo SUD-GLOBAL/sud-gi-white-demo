@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sud_white_demo_page_link">Pautan permainan</string>
+    <string name="sud_white_demo_page_embedded">Gunakan paparan hos</string>
+    <string name="sud_white_demo_page_custom">Gunakan kapsul Demo</string>
+    <string name="sud_white_demo_page_load">Muatkan permainan</string>
+    <string name="sud_white_demo_page_more">Demo · Lagi</string>
+    <string name="sud_white_demo_page_close">Tutup</string>
+    <string name="sud_white_demo_page_more_title">Menu Demo</string>
+    <string name="sud_white_demo_page_game">ID permainan %1$s</string>
+    <string name="sud_white_demo_page_required">Masukkan pautan permainan</string>
+    <string name="sud_white_demo_page_ready">Sedia</string>
+    <string name="sud_white_demo_page_wait">Memuatkan…</string>
+    <string name="sud_white_demo_page_running">Permainan berjalan</string>
+    <string name="sud_white_demo_page_closed">Permainan ditutup</string>
+    <string name="sud_white_demo_page_error">Ralat %1$d</string>
+    <string name="sud_white_demo_page_ids_hint">ID permainan, pisahkan dengan koma</string>
+    <string name="sud_white_demo_page_prefetch">Pramuat permainan</string>
+    <string name="sud_white_demo_page_prefetch_called">%2$s · Pramuat diminta (%1$d)</string>
+    <string name="sud_white_demo_page_preload">Pautan pramuat dihantar</string>
+    <string name="sud_white_demo_page_logout">Log keluar</string>
+    <string name="sud_white_demo_page_example">Main permainan contoh</string>
+    <string name="sud_white_demo_page_monitor">Pemantauan permainan</string>
+    <string name="sud_white_demo_page_performance">Pemantauan prestasi</string>
+    <string name="sud_white_demo_page_events">Log peristiwa</string>
+    <string name="sud_white_demo_page_code_failed">Gagal mendapatkan kod log masuk · %1$s (%2$d). Ketik permainan untuk cuba lagi.</string>
+</resources>

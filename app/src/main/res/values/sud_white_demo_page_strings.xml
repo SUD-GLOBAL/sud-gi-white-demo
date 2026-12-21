@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sud_white_demo_page_hint" translatable="false">%1$s://white/…</string>
+    <string name="sud_white_demo_page_link">Game link</string>
+    <string name="sud_white_demo_page_embedded">Use host View</string>
+    <string name="sud_white_demo_page_custom">Use Demo capsule</string>
+    <string name="sud_white_demo_page_load">Load game</string>
+    <string name="sud_white_demo_page_more">Demo · More</string>
+    <string name="sud_white_demo_page_close">Close</string>
+    <string name="sud_white_demo_page_more_title">Demo menu</string>
+    <string name="sud_white_demo_page_game">Game ID %1$s</string>
+    <string name="sud_white_demo_page_required">Enter a game link</string>
+    <string name="sud_white_demo_page_ready">Ready</string>
+    <string name="sud_white_demo_page_wait">Loading…</string>
+    <string name="sud_white_demo_page_running">Running</string>
+    <string name="sud_white_demo_page_closed">Game closed</string>
+    <string name="sud_white_demo_page_error">Error %1$d</string>
+    <string name="sud_white_demo_page_ids_hint">Game IDs separated by commas (,)</string>
+    <string name="sud_white_demo_page_prefetch">Preload games</string>
+    <string name="sud_white_demo_page_prefetch_called">%2$s · Preload requested (%1$d)</string>
+    <string name="sud_white_demo_page_preload">Preload link submitted</string>
+    <string name="sud_white_demo_page_list_type" translatable="false">List&lt;String&gt;</string>
+    <string name="sud_white_demo_page_string_type" translatable="false">String</string>
+    <string name="sud_white_demo_page_account_a" translatable="false">A</string>
+    <string name="sud_white_demo_page_account_b" translatable="false">B</string>
+    <string name="sud_white_demo_page_logout">Sign out</string>
+    <string name="sud_white_demo_page_example">Play sample game</string>
+    <string name="sud_white_demo_page_monitor">Game monitoring</string>
+    <string name="sud_white_demo_page_performance">Performance monitoring</string>
+    <string name="sud_white_demo_page_events">Event log</string>
+    <string name="sud_white_demo_page_code_failed">Could not get a sign-in code · %1$s (%2$d). Tap to retry.</string>
+</resources>

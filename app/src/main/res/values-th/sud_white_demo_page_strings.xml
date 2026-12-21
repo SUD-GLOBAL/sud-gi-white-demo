@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sud_white_demo_page_link">ลิงก์เกม</string>
+    <string name="sud_white_demo_page_embedded">แสดงในหน้าของแอป</string>
+    <string name="sud_white_demo_page_custom">ใช้แคปซูลเดโม</string>
+    <string name="sud_white_demo_page_load">โหลดเกม</string>
+    <string name="sud_white_demo_page_more">เดโม · เพิ่มเติม</string>
+    <string name="sud_white_demo_page_close">ปิด</string>
+    <string name="sud_white_demo_page_more_title">เมนูเดโม</string>
+    <string name="sud_white_demo_page_game">รหัสเกม %1$s</string>
+    <string name="sud_white_demo_page_required">ป้อนลิงก์เกม</string>
+    <string name="sud_white_demo_page_ready">พร้อมแล้ว</string>
+    <string name="sud_white_demo_page_wait">กำลังโหลด…</string>
+    <string name="sud_white_demo_page_running">เกมกำลังทำงาน</string>
+    <string name="sud_white_demo_page_closed">ปิดเกมแล้ว</string>
+    <string name="sud_white_demo_page_error">ข้อผิดพลาด %1$d</string>
+    <string name="sud_white_demo_page_ids_hint">ป้อน ID เกมโดยคั่นด้วยจุลภาค (,)</string>
+    <string name="sud_white_demo_page_prefetch">โหลดเกมล่วงหน้า</string>
+    <string name="sud_white_demo_page_prefetch_called">%2$s · ส่งคำขอโหลดล่วงหน้าแล้ว %1$d เกม</string>
+    <string name="sud_white_demo_page_preload">ส่งลิงก์โหลดล่วงหน้าแล้ว</string>
+    <string name="sud_white_demo_page_logout">ออกจากระบบ</string>
+    <string name="sud_white_demo_page_example">เล่นเกมตัวอย่าง</string>
+    <string name="sud_white_demo_page_monitor">ติดตามเกม</string>
+    <string name="sud_white_demo_page_performance">ติดตามประสิทธิภาพ</string>
+    <string name="sud_white_demo_page_events">บันทึกเหตุการณ์</string>
+    <string name="sud_white_demo_page_code_failed">รับรหัสเข้าสู่ระบบไม่สำเร็จ · %1$s (%2$d) แตะเกมเพื่อลองอีกครั้ง</string>
+</resources>

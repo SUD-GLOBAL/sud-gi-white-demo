@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sud_white_demo_page_link">ゲームリンク</string>
+    <string name="sud_white_demo_page_embedded">ホストの View に表示</string>
+    <string name="sud_white_demo_page_custom">デモのカプセルを使用</string>
+    <string name="sud_white_demo_page_load">ゲームを読み込む</string>
+    <string name="sud_white_demo_page_more">デモ · その他</string>
+    <string name="sud_white_demo_page_close">閉じる</string>
+    <string name="sud_white_demo_page_more_title">デモメニュー</string>
+    <string name="sud_white_demo_page_game">ゲーム ID %1$s</string>
+    <string name="sud_white_demo_page_required">ゲームリンクを入力してください</string>
+    <string name="sud_white_demo_page_ready">初期化完了</string>
+    <string name="sud_white_demo_page_wait">読み込み中…</string>
+    <string name="sud_white_demo_page_running">ゲーム実行中</string>
+    <string name="sud_white_demo_page_closed">ゲーム終了</string>
+    <string name="sud_white_demo_page_error">エラー %1$d</string>
+    <string name="sud_white_demo_page_ids_hint">ゲーム ID を半角カンマ区切りで入力</string>
+    <string name="sud_white_demo_page_prefetch">ゲームを事前読み込み</string>
+    <string name="sud_white_demo_page_prefetch_called">%2$s · 事前読み込みをリクエストしました（%1$d 件）</string>
+    <string name="sud_white_demo_page_preload">事前読み込みリンクを送信しました</string>
+    <string name="sud_white_demo_page_logout">ログアウト</string>
+    <string name="sud_white_demo_page_example">サンプルゲームを起動</string>
+    <string name="sud_white_demo_page_monitor">ゲームの監視</string>
+    <string name="sud_white_demo_page_performance">パフォーマンスの監視</string>
+    <string name="sud_white_demo_page_events">イベントログ</string>
+    <string name="sud_white_demo_page_code_failed">認証コードを取得できません · %1$s（%2$d）。もう一度ゲームをタップしてください。</string>
+</resources>

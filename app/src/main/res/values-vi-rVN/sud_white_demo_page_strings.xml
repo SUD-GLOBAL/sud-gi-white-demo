@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sud_white_demo_page_link">Liên kết trò chơi</string>
+    <string name="sud_white_demo_page_embedded">Hiển thị trong ứng dụng chủ</string>
+    <string name="sud_white_demo_page_custom">Dùng thanh nút Demo</string>
+    <string name="sud_white_demo_page_load">Tải trò chơi</string>
+    <string name="sud_white_demo_page_more">Demo · Thêm</string>
+    <string name="sud_white_demo_page_close">Đóng</string>
+    <string name="sud_white_demo_page_more_title">Trình đơn Demo</string>
+    <string name="sud_white_demo_page_game">ID trò chơi %1$s</string>
+    <string name="sud_white_demo_page_required">Nhập liên kết trò chơi</string>
+    <string name="sud_white_demo_page_ready">Đã sẵn sàng</string>
+    <string name="sud_white_demo_page_wait">Đang tải…</string>
+    <string name="sud_white_demo_page_running">Đang chạy trò chơi</string>
+    <string name="sud_white_demo_page_closed">Đã đóng trò chơi</string>
+    <string name="sud_white_demo_page_error">Lỗi %1$d</string>
+    <string name="sud_white_demo_page_ids_hint">ID trò chơi, phân tách bằng dấu phẩy</string>
+    <string name="sud_white_demo_page_prefetch">Tải trước trò chơi</string>
+    <string name="sud_white_demo_page_prefetch_called">%2$s · Đã yêu cầu tải trước %1$d trò chơi</string>
+    <string name="sud_white_demo_page_preload">Đã gửi liên kết tải trước</string>
+    <string name="sud_white_demo_page_logout">Đăng xuất</string>
+    <string name="sud_white_demo_page_example">Chơi trò chơi mẫu</string>
+    <string name="sud_white_demo_page_monitor">Giám sát trò chơi</string>
+    <string name="sud_white_demo_page_performance">Giám sát hiệu suất</string>
+    <string name="sud_white_demo_page_events">Nhật ký sự kiện</string>
+    <string name="sud_white_demo_page_code_failed">Không nhận được mã đăng nhập · %1$s (%2$d). Chạm lại vào trò chơi.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sud_white_demo_page_link">游戏链接</string>
+    <string name="sud_white_demo_page_embedded">宿主 View 渲染</string>
+    <string name="sud_white_demo_page_custom">使用 Demo 胶囊</string>
+    <string name="sud_white_demo_page_load">加载游戏</string>
+    <string name="sud_white_demo_page_more">Demo · 更多</string>
+    <string name="sud_white_demo_page_close">关闭</string>
+    <string name="sud_white_demo_page_more_title">Demo 更多面板</string>
+    <string name="sud_white_demo_page_game">游戏 ID %1$s</string>
+    <string name="sud_white_demo_page_required">请输入游戏链接</string>
+    <string name="sud_white_demo_page_ready">初始化完成</string>
+    <string name="sud_white_demo_page_wait">加载中…</string>
+    <string name="sud_white_demo_page_running">游戏运行中</string>
+    <string name="sud_white_demo_page_closed">游戏已关闭</string>
+    <string name="sud_white_demo_page_error">错误码 %1$d</string>
+    <string name="sud_white_demo_page_ids_hint">请输入游戏 ID，多个用英文逗号分隔</string>
+    <string name="sud_white_demo_page_prefetch">预加载游戏</string>
+    <string name="sud_white_demo_page_prefetch_called">%2$s · 已调用预加载（%1$d 个游戏）</string>
+    <string name="sud_white_demo_page_preload">已提交预加载链接</string>
+    <string name="sud_white_demo_page_logout">退出登录</string>
+    <string name="sud_white_demo_page_example">打开示例游戏</string>
+    <string name="sud_white_demo_page_monitor">游戏监控</string>
+    <string name="sud_white_demo_page_performance">性能监控</string>
+    <string name="sud_white_demo_page_events">事件记录</string>
+    <string name="sud_white_demo_page_code_failed">取码失败 · %1$s（%2$d），请重新点击游戏</string>
+</resources>
