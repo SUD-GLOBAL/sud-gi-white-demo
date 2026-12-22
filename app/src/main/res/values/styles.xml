@@ -3,6 +3,7 @@
     <style
         name="sud_white_demo_theme"
         parent="Theme.AppCompat.Light.NoActionBar">
-        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:windowBackground">@color/sud_white_demo_page_canvas</item>
+        <item name="sud_white_demo_page_show_games">true</item>
     </style>
 </resources>

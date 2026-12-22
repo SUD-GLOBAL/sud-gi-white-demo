@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="sud_white_demo_page_link">Ссылка на игру</string>
-    <string name="sud_white_demo_page_embedded">Встроить в экран приложения</string>
-    <string name="sud_white_demo_page_custom">Использовать капсулу демо</string>
-    <string name="sud_white_demo_page_load">Загрузить игру</string>
     <string name="sud_white_demo_page_more">Демо · Ещё</string>
     <string name="sud_white_demo_page_close">Закрыть</string>
     <string name="sud_white_demo_page_more_title">Меню демо</string>
@@ -14,14 +10,40 @@
     <string name="sud_white_demo_page_running">Игра запущена</string>
     <string name="sud_white_demo_page_closed">Игра закрыта</string>
     <string name="sud_white_demo_page_error">Ошибка %1$d</string>
+    <string name="sud_white_demo_page_signed_out_error">Вы не вошли. Выберите аккаунт (ошибка %1$d)</string>
     <string name="sud_white_demo_page_ids_hint">ID игр через запятую</string>
     <string name="sud_white_demo_page_prefetch">Предзагрузить игры</string>
     <string name="sud_white_demo_page_prefetch_called">%2$s · Отправлен запрос на предзагрузку (%1$d)</string>
     <string name="sud_white_demo_page_preload">Ссылка на предзагрузку отправлена</string>
+    <string name="sud_white_demo_page_accounts">Тестовый аккаунт</string>
+    <string name="sud_white_demo_page_account_a">Аккаунт A</string>
+    <string name="sud_white_demo_page_account_b">Аккаунт B</string>
+    <string name="sud_white_demo_page_account_hint">A и B — разные аккаунты. Вход выполняется автоматически при запуске игры.</string>
+    <string name="sud_white_demo_page_signed_out">Вы вышли из аккаунта. Выберите аккаунт, иначе запросы игры на вход будут отменены.</string>
+    <string name="sud_white_demo_page_launch">Запуск игры</string>
+    <string name="sud_white_demo_page_try_game">Играть в «%1$s»</string>
+    <string name="sud_white_demo_page_link">Или вставьте ссылку на игру</string>
+    <string name="sud_white_demo_page_load">Открыть по ссылке</string>
+    <string name="sud_white_demo_page_retry">Повторить инициализацию</string>
+    <string name="sud_white_demo_page_display">Способ запуска игры</string>
+    <string name="sud_white_demo_page_standalone">Отдельный экран (по умолчанию)</string>
+    <string name="sud_white_demo_page_standalone_hint">SDK создаёт экран игры и управляет им, что ускоряет интеграцию.</string>
+    <string name="sud_white_demo_page_embedded">Встроить в экран приложения</string>
+    <string name="sud_white_demo_page_embedded_hint">Приложение предоставляет контейнер View и управляет расположением игры и взаимодействием с экраном.</string>
+    <string name="sud_white_demo_page_custom">Использовать демо-меню в правом верхнем углу</string>
+    <string name="sud_white_demo_page_prefetch_hint">Загрузите ресурсы без запуска игры. Можно проверить оба формата ввода.</string>
+    <string name="sud_white_demo_page_by_list">Загрузить списком</string>
+    <string name="sud_white_demo_page_by_string">Загрузить строкой</string>
+    <string name="sud_white_demo_page_monitor">Записывать время запуска и события игры</string>
+    <string name="sud_white_demo_page_performance">Записывать частоту кадров и расход памяти</string>
+    <string name="sud_white_demo_page_events">Мониторинг и журнал</string>
     <string name="sud_white_demo_page_logout">Выйти</string>
     <string name="sud_white_demo_page_example">Запустить демоигру</string>
-    <string name="sud_white_demo_page_monitor">Мониторинг игры</string>
-    <string name="sud_white_demo_page_performance">Мониторинг производительности</string>
-    <string name="sud_white_demo_page_events">Журнал событий</string>
     <string name="sud_white_demo_page_code_failed">Не удалось получить код входа · %1$s (%2$d). Нажмите на игру ещё раз.</string>
+    <string name="sud_white_demo_page_games">Избранные игры</string>
+    <string name="sud_white_demo_page_tools">Отладка</string>
+    <string name="sud_white_demo_page_play">Играть</string>
+    <string name="sud_white_demo_page_matching">Поиск пар</string>
+    <string name="sud_white_demo_page_puzzle">Головоломка</string>
+    <string name="sud_white_demo_page_strategy">Стратегия</string>
 </resources>

@@ -5,15 +5,43 @@
     android:layout_height="match_parent"
     android:orientation="vertical">
 
-    <TextView
-        android:id="@+id/sud_white_demo_page_status"
+    <LinearLayout
+        android:id="@+id/sud_white_demo_page_header"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:padding="16dp"
-        android:accessibilityLiveRegion="polite"
         android:background="@color/sud_white_demo_page_ink"
-        android:textColor="@android:color/white"
-        android:textSize="14sp" />
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/sud_white_demo_page_status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:accessibilityLiveRegion="polite"
+            android:padding="16dp"
+            android:textColor="@android:color/white"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/sud_white_demo_page_switch"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:maxWidth="168dp"
+            android:minHeight="48dp"
+            android:textAllCaps="false"
+            android:textColor="@color/sud_white_demo_page_accent"
+            android:textSize="14sp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <ViewStub
+        android:id="@+id/sud_white_demo_page_catalog"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout="@layout/sud_white_demo_page_games" />
 
     <ScrollView
         android:id="@+id/sud_white_demo_page_form"
@@ -25,219 +53,224 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:padding="24dp"
-            android:orientation="vertical">
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="24dp">
 
             <TextView
                 android:id="@+id/sud_white_demo_page_title"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:textColor="@color/sud_white_demo_page_ink"
-                android:textSize="24sp"
-                android:textStyle="bold" />
-
-            <RadioGroup
-                android:id="@+id/sud_white_demo_page_accounts"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:orientation="horizontal"
-                android:saveEnabled="false">
-
-                <RadioButton
-                    android:id="@+id/sud_white_demo_page_a"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:minWidth="60dp"
-                    android:minHeight="48dp"
-                    android:saveEnabled="false"
-                    android:text="@string/sud_white_demo_page_account_a"
-                    android:textColor="@color/sud_white_demo_page_ink" />
-
-                <RadioButton
-                    android:id="@+id/sud_white_demo_page_b"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:minWidth="60dp"
-                    android:minHeight="48dp"
-                    android:saveEnabled="false"
-                    android:text="@string/sud_white_demo_page_account_b"
-                    android:textColor="@color/sud_white_demo_page_ink" />
-
-                <RadioButton
-                    android:id="@+id/sud_white_demo_page_sign_out"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:minHeight="48dp"
-                    android:saveEnabled="false"
-                    android:text="@string/sud_white_demo_page_logout"
-                    android:textColor="@color/sud_white_demo_page_ink" />
-            </RadioGroup>
-
-            <Button
-                android:id="@+id/sud_white_demo_page_example"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
+                style="@style/sud_white_demo_page_heading"
                 android:layout_marginTop="8dp"
-                android:minHeight="56dp"
-                android:backgroundTint="@color/sud_white_demo_page_accent"
-                android:text="@string/sud_white_demo_page_example"
-                android:textAllCaps="false"
-                android:textColor="@android:color/white"
-                android:textSize="16sp" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="24dp"
-                android:text="@string/sud_white_demo_page_link"
-                android:textColor="@color/sud_white_demo_page_ink"
-                android:textSize="16sp" />
-
-            <EditText
-                android:id="@+id/sud_white_demo_page_link"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:minHeight="56dp"
-                android:hint="@string/sud_white_demo_page_link"
-                android:inputType="textUri"
-                android:saveEnabled="false"
-                android:imeOptions="actionDone"
-                android:importantForAutofill="no"
-                android:textColor="@color/sud_white_demo_page_ink"
-                android:textColorHint="@color/sud_white_demo_page_muted"
-                android:textSize="15sp" />
-
-            <CheckBox
-                android:id="@+id/sud_white_demo_page_embedded"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:minHeight="52dp"
-                android:saveEnabled="false"
-                android:text="@string/sud_white_demo_page_embedded"
-                android:textColor="@color/sud_white_demo_page_ink"
-                android:textSize="16sp" />
-
-            <CheckBox
-                android:id="@+id/sud_white_demo_page_custom"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:minHeight="52dp"
-                android:text="@string/sud_white_demo_page_custom"
-                android:textColor="@color/sud_white_demo_page_ink"
-                android:textSize="16sp" />
-
-            <CheckBox
-                android:id="@+id/sud_white_demo_page_monitor"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:minHeight="48dp"
-                android:saveEnabled="false"
-                android:text="@string/sud_white_demo_page_monitor"
-                android:textColor="@color/sud_white_demo_page_ink"
-                android:textSize="16sp" />
-
-            <CheckBox
-                android:id="@+id/sud_white_demo_page_performance"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:minHeight="48dp"
-                android:saveEnabled="false"
-                android:text="@string/sud_white_demo_page_performance"
-                android:textColor="@color/sud_white_demo_page_ink"
-                android:textSize="16sp" />
-
-            <Button
-                android:id="@+id/sud_white_demo_page_load"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
-                android:minHeight="56dp"
-                android:backgroundTint="@color/sud_white_demo_page_accent"
-                android:text="@string/sud_white_demo_page_load"
-                android:textAllCaps="false"
-                android:textColor="@android:color/white"
-                android:textSize="16sp" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="24dp"
-                android:text="@string/sud_white_demo_page_prefetch"
-                android:textColor="@color/sud_white_demo_page_ink"
-                android:textSize="16sp" />
-
-            <EditText
-                android:id="@+id/sud_white_demo_page_ids"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:minHeight="56dp"
-                android:hint="@string/sud_white_demo_page_ids_hint"
-                android:inputType="textNoSuggestions"
-                android:saveEnabled="false"
-                android:imeOptions="actionDone"
-                android:importantForAutofill="no"
-                android:textColor="@color/sud_white_demo_page_ink"
-                android:textColorHint="@color/sud_white_demo_page_muted"
-                android:textSize="15sp" />
+                android:layout_marginBottom="6dp"
+                android:textSize="28sp" />
 
             <LinearLayout
-                style="?android:attr/buttonBarStyle"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:baselineAligned="false"
-                android:orientation="horizontal">
+                style="@style/sud_white_demo_page_section"
+                android:paddingTop="4dp">
 
-                <Button
-                    android:id="@+id/sud_white_demo_page_prefetch"
-                    style="?android:attr/buttonBarButtonStyle"
-                    android:layout_width="0dp"
+                <LinearLayout
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginEnd="4dp"
-                    android:layout_weight="1"
-                    android:minHeight="52dp"
-                    android:background="@drawable/sud_white_demo_page_prefetch"
-                    android:text="@string/sud_white_demo_page_list_type"
-                    android:textAllCaps="false"
-                    android:textColor="@android:color/white"
-                    android:textSize="15sp" />
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
 
-                <Button
-                    android:id="@+id/sud_white_demo_page_prefetch_string"
-                    style="?android:attr/buttonBarButtonStyle"
-                    android:layout_width="0dp"
+                    <TextView
+                        style="@style/sud_white_demo_page_heading"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:gravity="center_vertical"
+                        android:minHeight="48dp"
+                        android:text="@string/sud_white_demo_page_accounts" />
+
+                    <Button
+                        android:id="@+id/sud_white_demo_page_sign_out"
+                        style="?android:attr/buttonBarButtonStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:maxWidth="132dp"
+                        android:minHeight="48dp"
+                        android:text="@string/sud_white_demo_page_logout"
+                        android:textAllCaps="false"
+                        android:textColor="@color/sud_white_demo_page_accent"
+                        android:textSize="14sp" />
+                </LinearLayout>
+
+                <RadioGroup
+                    android:id="@+id/sud_white_demo_page_accounts"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginStart="4dp"
-                    android:layout_weight="1"
-                    android:minHeight="52dp"
-                    android:background="@drawable/sud_white_demo_page_prefetch"
-                    android:text="@string/sud_white_demo_page_string_type"
-                    android:textAllCaps="false"
-                    android:textColor="@android:color/white"
-                    android:textSize="15sp" />
+                    android:layout_marginTop="4dp"
+                    android:orientation="horizontal"
+                    android:saveEnabled="false">
+
+                    <RadioButton
+                        android:id="@+id/sud_white_demo_page_a"
+                        style="@style/sud_white_demo_page_choice"
+                        android:layout_marginEnd="5dp"
+                        android:text="@string/sud_white_demo_page_account_a" />
+
+                    <RadioButton
+                        android:id="@+id/sud_white_demo_page_b"
+                        style="@style/sud_white_demo_page_choice"
+                        android:layout_marginStart="5dp"
+                        android:text="@string/sud_white_demo_page_account_b" />
+                </RadioGroup>
+
+                <TextView
+                    android:id="@+id/sud_white_demo_page_account_hint"
+                    style="@style/sud_white_demo_page_caption"
+                    android:layout_marginTop="10dp"
+                    android:accessibilityLiveRegion="polite" />
             </LinearLayout>
 
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="24dp"
-                android:text="@string/sud_white_demo_page_events"
-                android:textColor="@color/sud_white_demo_page_ink"
-                android:textSize="16sp"
-                android:textStyle="bold" />
+            <LinearLayout style="@style/sud_white_demo_page_section">
 
-            <TextView
-                android:id="@+id/sud_white_demo_page_records"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:fontFamily="monospace"
-                android:saveEnabled="false"
-                android:textColor="@color/sud_white_demo_page_ink"
-                android:textSize="13sp" />
+                <TextView
+                    style="@style/sud_white_demo_page_heading"
+                    android:text="@string/sud_white_demo_page_launch" />
+
+                <Button
+                    android:id="@+id/sud_white_demo_page_example"
+                    style="@style/sud_white_demo_page_action"
+                    android:layout_marginTop="14dp"
+                    android:background="@drawable/sud_white_demo_page_play"
+                    android:text="@string/sud_white_demo_page_example"
+                    android:textColor="@android:color/white"
+                    android:textSize="16sp" />
+
+                <TextView
+                    style="@style/sud_white_demo_page_caption"
+                    android:layout_marginTop="18dp"
+                    android:text="@string/sud_white_demo_page_link" />
+
+                <EditText
+                    android:id="@+id/sud_white_demo_page_link"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/sud_white_demo_page_link"
+                    android:imeOptions="actionDone"
+                    android:importantForAutofill="no"
+                    android:inputType="textUri|textMultiLine"
+                    android:minHeight="52dp"
+                    android:saveEnabled="false"
+                    android:textColor="@color/sud_white_demo_page_ink"
+                    android:textColorHint="@color/sud_white_demo_page_muted"
+                    android:textSize="15sp" />
+
+                <Button
+                    android:id="@+id/sud_white_demo_page_load"
+                    style="@style/sud_white_demo_page_action"
+                    android:text="@string/sud_white_demo_page_load" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/sud_white_demo_page_section">
+
+                <TextView
+                    style="@style/sud_white_demo_page_heading"
+                    android:layout_marginBottom="6dp"
+                    android:text="@string/sud_white_demo_page_display" />
+
+                <RadioGroup
+                    android:id="@+id/sud_white_demo_page_modes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="6dp"
+                    android:orientation="vertical"
+                    android:saveEnabled="false">
+
+                    <RadioButton
+                        android:id="@+id/sud_white_demo_page_standalone"
+                        style="@style/sud_white_demo_page_mode" />
+
+                    <RadioButton
+                        android:id="@+id/sud_white_demo_page_embedded"
+                        style="@style/sud_white_demo_page_mode" />
+                </RadioGroup>
+
+                <CheckBox
+                    android:id="@+id/sud_white_demo_page_custom"
+                    style="@style/sud_white_demo_page_option"
+                    android:text="@string/sud_white_demo_page_custom" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/sud_white_demo_page_section">
+
+                <TextView
+                    style="@style/sud_white_demo_page_heading"
+                    android:text="@string/sud_white_demo_page_prefetch" />
+
+                <TextView
+                    style="@style/sud_white_demo_page_caption"
+                    android:text="@string/sud_white_demo_page_prefetch_hint" />
+
+                <EditText
+                    android:id="@+id/sud_white_demo_page_ids"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/sud_white_demo_page_ids_hint"
+                    android:imeOptions="actionDone"
+                    android:importantForAutofill="no"
+                    android:inputType="textNoSuggestions|textMultiLine"
+                    android:minHeight="56dp"
+                    android:saveEnabled="false"
+                    android:textColor="@color/sud_white_demo_page_ink"
+                    android:textColorHint="@color/sud_white_demo_page_muted"
+                    android:textSize="15sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/sud_white_demo_page_prefetch"
+                        style="@style/sud_white_demo_page_action"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1"
+                        android:text="@string/sud_white_demo_page_by_list" />
+
+                    <Button
+                        android:id="@+id/sud_white_demo_page_prefetch_string"
+                        style="@style/sud_white_demo_page_action"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1"
+                        android:text="@string/sud_white_demo_page_by_string" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout style="@style/sud_white_demo_page_section">
+
+                <TextView
+                    style="@style/sud_white_demo_page_heading"
+                    android:layout_marginBottom="6dp"
+                    android:text="@string/sud_white_demo_page_events" />
+
+                <CheckBox
+                    android:id="@+id/sud_white_demo_page_monitor"
+                    style="@style/sud_white_demo_page_option"
+                    android:saveEnabled="false"
+                    android:text="@string/sud_white_demo_page_monitor" />
+
+                <CheckBox
+                    android:id="@+id/sud_white_demo_page_performance"
+                    style="@style/sud_white_demo_page_option"
+                    android:saveEnabled="false"
+                    android:text="@string/sud_white_demo_page_performance" />
+
+                <TextView
+                    android:id="@+id/sud_white_demo_page_records"
+                    style="@style/sud_white_demo_page_caption"
+                    android:layout_marginTop="12dp"
+                    android:fontFamily="monospace"
+                    android:saveEnabled="false"
+                    android:textSize="13sp" />
+            </LinearLayout>
         </LinearLayout>
     </ScrollView>
 

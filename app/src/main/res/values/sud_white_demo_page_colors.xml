@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <attr name="sud_white_demo_page_show_games" format="boolean" />
     <color name="sud_white_demo_page_canvas">#F5F7FB</color>
     <color name="sud_white_demo_page_ink">#182339</color>
     <color name="sud_white_demo_page_muted">#596982</color>
     <color name="sud_white_demo_page_accent">#1255BD</color>
+    <color name="sud_white_demo_page_play">#315AE7</color>
+    <color name="sud_white_demo_page_highlight">#18315AE7</color>
 </resources>

@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="sud_white_demo_page_link">ลิงก์เกม</string>
-    <string name="sud_white_demo_page_embedded">แสดงในหน้าของแอป</string>
-    <string name="sud_white_demo_page_custom">ใช้แคปซูลเดโม</string>
-    <string name="sud_white_demo_page_load">โหลดเกม</string>
     <string name="sud_white_demo_page_more">เดโม · เพิ่มเติม</string>
     <string name="sud_white_demo_page_close">ปิด</string>
     <string name="sud_white_demo_page_more_title">เมนูเดโม</string>
@@ -14,14 +10,40 @@
     <string name="sud_white_demo_page_running">เกมกำลังทำงาน</string>
     <string name="sud_white_demo_page_closed">ปิดเกมแล้ว</string>
     <string name="sud_white_demo_page_error">ข้อผิดพลาด %1$d</string>
+    <string name="sud_white_demo_page_signed_out_error">ยังไม่ได้เข้าสู่ระบบ โปรดเลือกบัญชีก่อน (รหัสข้อผิดพลาด %1$d)</string>
     <string name="sud_white_demo_page_ids_hint">ป้อน ID เกมโดยคั่นด้วยจุลภาค (,)</string>
     <string name="sud_white_demo_page_prefetch">โหลดเกมล่วงหน้า</string>
     <string name="sud_white_demo_page_prefetch_called">%2$s · ส่งคำขอโหลดล่วงหน้าแล้ว %1$d เกม</string>
     <string name="sud_white_demo_page_preload">ส่งลิงก์โหลดล่วงหน้าแล้ว</string>
+    <string name="sud_white_demo_page_accounts">บัญชีทดสอบ</string>
+    <string name="sud_white_demo_page_account_a">บัญชี A</string>
+    <string name="sud_white_demo_page_account_b">บัญชี B</string>
+    <string name="sud_white_demo_page_account_hint">A และ B เป็นบัญชีแยกกัน ระบบจะเข้าสู่ระบบอัตโนมัติเมื่อเริ่มเกม</string>
+    <string name="sud_white_demo_page_signed_out">ออกจากระบบแล้ว โปรดเลือกบัญชี มิฉะนั้นคำขอเข้าสู่ระบบจากเกมจะถูกยกเลิก</string>
+    <string name="sud_white_demo_page_launch">เริ่มเกม</string>
+    <string name="sud_white_demo_page_try_game">เล่น %1$s</string>
+    <string name="sud_white_demo_page_link">หรือวางลิงก์เกม</string>
+    <string name="sud_white_demo_page_load">เปิดจากลิงก์</string>
+    <string name="sud_white_demo_page_retry">เริ่มต้นระบบอีกครั้ง</string>
+    <string name="sud_white_demo_page_display">วิธีเปิดเกม</string>
+    <string name="sud_white_demo_page_standalone">หน้าเกมแยก (ค่าเริ่มต้น)</string>
+    <string name="sud_white_demo_page_standalone_hint">SDK สร้างและจัดการหน้าเกมเพื่อให้เชื่อมต่อได้รวดเร็ว</string>
+    <string name="sud_white_demo_page_embedded">ฝังในหน้าแอป</string>
+    <string name="sud_white_demo_page_embedded_hint">แอปจัดเตรียมคอนเทนเนอร์ View เพื่อควบคุมการจัดวางเกมและการโต้ตอบบนหน้าจอ</string>
+    <string name="sud_white_demo_page_custom">ใช้เมนูเดโมที่มุมขวาบน</string>
+    <string name="sud_white_demo_page_prefetch_hint">เตรียมทรัพยากรโดยไม่เปิดเกม ลองใช้ข้อมูลได้ทั้งสองรูปแบบ</string>
+    <string name="sud_white_demo_page_by_list">โหลดล่วงหน้าแบบรายการ</string>
+    <string name="sud_white_demo_page_by_string">โหลดล่วงหน้าแบบสตริง</string>
+    <string name="sud_white_demo_page_monitor">บันทึกเวลาเริ่มเกมและเหตุการณ์ในเกม</string>
+    <string name="sud_white_demo_page_performance">บันทึกอัตราเฟรมและการใช้หน่วยความจำ</string>
+    <string name="sud_white_demo_page_events">การตรวจสอบและบันทึก</string>
     <string name="sud_white_demo_page_logout">ออกจากระบบ</string>
     <string name="sud_white_demo_page_example">เล่นเกมตัวอย่าง</string>
-    <string name="sud_white_demo_page_monitor">ติดตามเกม</string>
-    <string name="sud_white_demo_page_performance">ติดตามประสิทธิภาพ</string>
-    <string name="sud_white_demo_page_events">บันทึกเหตุการณ์</string>
     <string name="sud_white_demo_page_code_failed">รับรหัสเข้าสู่ระบบไม่สำเร็จ · %1$s (%2$d) แตะเกมเพื่อลองอีกครั้ง</string>
+    <string name="sud_white_demo_page_games">เกมแนะนำ</string>
+    <string name="sud_white_demo_page_tools">เครื่องมือดีบัก</string>
+    <string name="sud_white_demo_page_play">เล่น</string>
+    <string name="sud_white_demo_page_matching">จับคู่</string>
+    <string name="sud_white_demo_page_puzzle">ปริศนา</string>
+    <string name="sud_white_demo_page_strategy">กลยุทธ์</string>
 </resources>

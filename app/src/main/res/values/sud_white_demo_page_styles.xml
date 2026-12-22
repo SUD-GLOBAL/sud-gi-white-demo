@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="sud_white_demo_page_section">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">14dp</item>
+        <item name="android:background">@drawable/sud_white_demo_page_card</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <style name="sud_white_demo_page_heading">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/sud_white_demo_page_ink</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="sud_white_demo_page_caption">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textColor">@color/sud_white_demo_page_muted</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="sud_white_demo_page_choice">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/sud_white_demo_page_choice</item>
+        <item name="android:buttonTint">@color/sud_white_demo_page_play</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:saveEnabled">false</item>
+        <item name="android:textColor">@color/sud_white_demo_page_ink</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="sud_white_demo_page_option">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:buttonTint">@color/sud_white_demo_page_accent</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textColor">@color/sud_white_demo_page_ink</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style
+        name="sud_white_demo_page_mode"
+        parent="sud_white_demo_page_option">
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:background">@drawable/sud_white_demo_page_choice</item>
+        <item name="android:gravity">start|top</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:saveEnabled">false</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style
+        name="sud_white_demo_page_action"
+        parent="@android:style/Widget.Material.Button.Borderless">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:background">@drawable/sud_white_demo_page_prefetch</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/sud_white_demo_page_accent</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

@@ -4,4 +4,7 @@
 /libs/*.aar
 /*.jks
 /*.keystore
-!/libs/sud-gi-white-game-only-release.aar
+!/libs/sud-gi-white-game-only-release-v1.2.1.23.aar
+!/libs/taku-c2s/anythink_network_csj_mix_7.8.1.4.1.1.aar
+!/libs/taku-c2s/anythink_network_mobrain_mix_plus_7.8.1.4.1.2.aar
+!/libs/taku-c2s/open_ad_sdk_7.8.1.4.aar

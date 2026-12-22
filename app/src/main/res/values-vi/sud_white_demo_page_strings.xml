@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="sud_white_demo_page_link">Liên kết trò chơi</string>
-    <string name="sud_white_demo_page_embedded">Hiển thị trong ứng dụng chủ</string>
-    <string name="sud_white_demo_page_custom">Dùng thanh nút Demo</string>
-    <string name="sud_white_demo_page_load">Tải trò chơi</string>
     <string name="sud_white_demo_page_more">Demo · Thêm</string>
     <string name="sud_white_demo_page_close">Đóng</string>
     <string name="sud_white_demo_page_more_title">Trình đơn Demo</string>
@@ -14,14 +10,40 @@
     <string name="sud_white_demo_page_running">Đang chạy trò chơi</string>
     <string name="sud_white_demo_page_closed">Đã đóng trò chơi</string>
     <string name="sud_white_demo_page_error">Lỗi %1$d</string>
+    <string name="sud_white_demo_page_signed_out_error">Chưa đăng nhập. Vui lòng chọn tài khoản (mã lỗi %1$d)</string>
     <string name="sud_white_demo_page_ids_hint">ID trò chơi, phân tách bằng dấu phẩy</string>
     <string name="sud_white_demo_page_prefetch">Tải trước trò chơi</string>
     <string name="sud_white_demo_page_prefetch_called">%2$s · Đã yêu cầu tải trước %1$d trò chơi</string>
     <string name="sud_white_demo_page_preload">Đã gửi liên kết tải trước</string>
+    <string name="sud_white_demo_page_accounts">Tài khoản thử nghiệm</string>
+    <string name="sud_white_demo_page_account_a">Tài khoản A</string>
+    <string name="sud_white_demo_page_account_b">Tài khoản B</string>
+    <string name="sud_white_demo_page_account_hint">A và B là hai tài khoản riêng biệt. Bạn sẽ tự động đăng nhập khi mở trò chơi.</string>
+    <string name="sud_white_demo_page_signed_out">Đã đăng xuất. Hãy chọn tài khoản để yêu cầu đăng nhập của trò chơi không bị hủy.</string>
+    <string name="sud_white_demo_page_launch">Mở trò chơi</string>
+    <string name="sud_white_demo_page_try_game">Chơi %1$s</string>
+    <string name="sud_white_demo_page_link">Hoặc dán liên kết trò chơi</string>
+    <string name="sud_white_demo_page_load">Mở bằng liên kết</string>
+    <string name="sud_white_demo_page_retry">Khởi tạo lại</string>
+    <string name="sud_white_demo_page_display">Cách mở trò chơi</string>
+    <string name="sud_white_demo_page_standalone">Màn hình trò chơi riêng (mặc định)</string>
+    <string name="sud_white_demo_page_standalone_hint">SDK tạo và quản lý màn hình trò chơi để tích hợp nhanh chóng.</string>
+    <string name="sud_white_demo_page_embedded">Nhúng vào màn hình ứng dụng</string>
+    <string name="sud_white_demo_page_embedded_hint">Ứng dụng cung cấp vùng chứa View để kiểm soát bố cục trò chơi và tương tác trên màn hình.</string>
+    <string name="sud_white_demo_page_custom">Dùng trình đơn bản demo ở góc trên bên phải</string>
+    <string name="sud_white_demo_page_prefetch_hint">Chuẩn bị tài nguyên mà không mở trò chơi. Bạn có thể thử cả hai định dạng.</string>
+    <string name="sud_white_demo_page_by_list">Tải trước theo danh sách</string>
+    <string name="sud_white_demo_page_by_string">Tải trước theo chuỗi</string>
+    <string name="sud_white_demo_page_monitor">Ghi thời gian khởi động và sự kiện trò chơi</string>
+    <string name="sud_white_demo_page_performance">Ghi tốc độ khung hình và mức dùng bộ nhớ</string>
+    <string name="sud_white_demo_page_events">Theo dõi và nhật ký</string>
     <string name="sud_white_demo_page_logout">Đăng xuất</string>
     <string name="sud_white_demo_page_example">Chơi trò chơi mẫu</string>
-    <string name="sud_white_demo_page_monitor">Giám sát trò chơi</string>
-    <string name="sud_white_demo_page_performance">Giám sát hiệu suất</string>
-    <string name="sud_white_demo_page_events">Nhật ký sự kiện</string>
     <string name="sud_white_demo_page_code_failed">Không nhận được mã đăng nhập · %1$s (%2$d). Chạm lại vào trò chơi.</string>
+    <string name="sud_white_demo_page_games">Trò chơi nổi bật</string>
+    <string name="sud_white_demo_page_tools">Công cụ gỡ lỗi</string>
+    <string name="sud_white_demo_page_play">Chơi</string>
+    <string name="sud_white_demo_page_matching">Ghép hình</string>
+    <string name="sud_white_demo_page_puzzle">Giải đố</string>
+    <string name="sud_white_demo_page_strategy">Chiến thuật</string>
 </resources>

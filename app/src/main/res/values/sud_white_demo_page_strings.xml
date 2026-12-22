@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="sud_white_demo_page_hint" translatable="false">%1$s://white/…</string>
-    <string name="sud_white_demo_page_link">Game link</string>
-    <string name="sud_white_demo_page_embedded">Use host View</string>
-    <string name="sud_white_demo_page_custom">Use Demo capsule</string>
-    <string name="sud_white_demo_page_load">Load game</string>
+    <string name="sud_white_demo_page_hint" translatable="false">%1$s://white/{gameId}</string>
     <string name="sud_white_demo_page_more">Demo · More</string>
     <string name="sud_white_demo_page_close">Close</string>
     <string name="sud_white_demo_page_more_title">Demo menu</string>
@@ -15,18 +11,48 @@
     <string name="sud_white_demo_page_running">Running</string>
     <string name="sud_white_demo_page_closed">Game closed</string>
     <string name="sud_white_demo_page_error">Error %1$d</string>
+    <string name="sud_white_demo_page_signed_out_error">Signed out. Choose an account (error %1$d)</string>
     <string name="sud_white_demo_page_ids_hint">Game IDs separated by commas (,)</string>
     <string name="sud_white_demo_page_prefetch">Preload games</string>
     <string name="sud_white_demo_page_prefetch_called">%2$s · Preload requested (%1$d)</string>
     <string name="sud_white_demo_page_preload">Preload link submitted</string>
     <string name="sud_white_demo_page_list_type" translatable="false">List&lt;String&gt;</string>
     <string name="sud_white_demo_page_string_type" translatable="false">String</string>
-    <string name="sud_white_demo_page_account_a" translatable="false">A</string>
-    <string name="sud_white_demo_page_account_b" translatable="false">B</string>
+    <string name="sud_white_demo_page_accounts">Test account</string>
+    <string name="sud_white_demo_page_account_a">Account A</string>
+    <string name="sud_white_demo_page_account_b">Account B</string>
+    <string name="sud_white_demo_page_account_hint">A and B are separate test accounts. Starting a game signs you in automatically.</string>
+    <string name="sud_white_demo_page_signed_out">Signed out. Choose an account before playing or sign-in requests will be canceled.</string>
+    <string name="sud_white_demo_page_launch">Start a game</string>
+    <string name="sud_white_demo_page_try_game">Play %1$s</string>
+    <string name="sud_white_demo_page_link">Or paste a game link</string>
+    <string name="sud_white_demo_page_load">Open from link</string>
+    <string name="sud_white_demo_page_retry">Retry setup</string>
+    <string name="sud_white_demo_page_display">How games open</string>
+    <string name="sud_white_demo_page_standalone">Separate game screen (default)</string>
+    <string name="sud_white_demo_page_standalone_hint">The SDK creates and manages the game screen for quick integration.</string>
+    <string name="sud_white_demo_page_embedded">Embed in the app</string>
+    <string name="sud_white_demo_page_embedded_hint">Provide a View container in your app to control the game layout and page interactions.</string>
+    <string name="sud_white_demo_page_custom">Use the Demo menu in the top right</string>
+    <string name="sud_white_demo_page_prefetch_hint">Prepare resources without opening the game. Try either input format.</string>
+    <string name="sud_white_demo_page_by_list">Preload as list</string>
+    <string name="sud_white_demo_page_by_string">Preload as string</string>
+    <string name="sud_white_demo_page_monitor">Log startup times and game events</string>
+    <string name="sud_white_demo_page_performance">Log frame rate and memory usage</string>
+    <string name="sud_white_demo_page_events">Monitoring and logs</string>
     <string name="sud_white_demo_page_logout">Sign out</string>
     <string name="sud_white_demo_page_example">Play sample game</string>
-    <string name="sud_white_demo_page_monitor">Game monitoring</string>
-    <string name="sud_white_demo_page_performance">Performance monitoring</string>
-    <string name="sud_white_demo_page_events">Event log</string>
     <string name="sud_white_demo_page_code_failed">Could not get a sign-in code · %1$s (%2$d). Tap to retry.</string>
+    <string name="sud_white_demo_page_games">Featured games</string>
+    <string name="sud_white_demo_page_tools">Demo tools</string>
+    <string name="sud_white_demo_page_play">Play</string>
+    <string name="sud_white_demo_page_matching">Matching</string>
+    <string name="sud_white_demo_page_puzzle">Puzzle</string>
+    <string name="sud_white_demo_page_strategy">Strategy</string>
+    <!-- 正式游戏名沿用游戏方提供的名称。 -->
+    <string name="sud_white_demo_page_sniper" translatable="false">狙击外星人</string>
+    <string name="sud_white_demo_page_fruit" translatable="false">消个水果</string>
+    <string name="sud_white_demo_page_apocalypse" translatable="false">末世来临</string>
+    <string name="sud_white_demo_page_panda" translatable="false">救救熊猫大消除</string>
+    <string name="sud_white_demo_page_pets" translatable="false">宠物大师</string>
 </resources>

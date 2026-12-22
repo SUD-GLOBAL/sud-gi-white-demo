@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="sud_white_demo_page_link">Spiellink</string>
-    <string name="sud_white_demo_page_embedded">Im Host-View anzeigen</string>
-    <string name="sud_white_demo_page_custom">Demo-Kapsel verwenden</string>
-    <string name="sud_white_demo_page_load">Spiel laden</string>
     <string name="sud_white_demo_page_more">Demo · Mehr</string>
     <string name="sud_white_demo_page_close">Schließen</string>
     <string name="sud_white_demo_page_more_title">Demo-Menü</string>
@@ -14,14 +10,40 @@
     <string name="sud_white_demo_page_running">Spiel läuft</string>
     <string name="sud_white_demo_page_closed">Spiel geschlossen</string>
     <string name="sud_white_demo_page_error">Fehler %1$d</string>
+    <string name="sud_white_demo_page_signed_out_error">Abgemeldet. Bitte Konto wählen (Fehler %1$d)</string>
     <string name="sud_white_demo_page_ids_hint">Spiel-IDs durch Kommas trennen</string>
     <string name="sud_white_demo_page_prefetch">Spiele vorladen</string>
     <string name="sud_white_demo_page_prefetch_called">%2$s · Vorladen angefordert (%1$d)</string>
     <string name="sud_white_demo_page_preload">Link zum Vorladen gesendet</string>
+    <string name="sud_white_demo_page_accounts">Testkonto</string>
+    <string name="sud_white_demo_page_account_a">Konto A</string>
+    <string name="sud_white_demo_page_account_b">Konto B</string>
+    <string name="sud_white_demo_page_account_hint">A und B sind getrennte Testkonten. Die Anmeldung erfolgt beim Spielstart automatisch.</string>
+    <string name="sud_white_demo_page_signed_out">Abgemeldet. Wähle ein Konto, sonst werden Anmeldeanfragen des Spiels abgebrochen.</string>
+    <string name="sud_white_demo_page_launch">Spiel starten</string>
+    <string name="sud_white_demo_page_try_game">%1$s spielen</string>
+    <string name="sud_white_demo_page_link">Oder Spiellink einfügen</string>
+    <string name="sud_white_demo_page_load">Über Link starten</string>
+    <string name="sud_white_demo_page_retry">Einrichtung wiederholen</string>
+    <string name="sud_white_demo_page_display">Spielstart</string>
+    <string name="sud_white_demo_page_standalone">Eigener Spielbildschirm (Standard)</string>
+    <string name="sud_white_demo_page_standalone_hint">Das SDK erstellt und verwaltet den Spielbildschirm für eine schnelle Integration.</string>
+    <string name="sud_white_demo_page_embedded">In die App einbetten</string>
+    <string name="sud_white_demo_page_embedded_hint">Die App stellt einen View-Container bereit und steuert das Spiellayout und die Interaktionen auf der Seite.</string>
+    <string name="sud_white_demo_page_custom">Demo-Menü oben rechts verwenden</string>
+    <string name="sud_white_demo_page_prefetch_hint">Ressourcen vorbereiten, ohne das Spiel zu starten. Beide Eingabeformate sind verfügbar.</string>
+    <string name="sud_white_demo_page_by_list">Als Liste vorladen</string>
+    <string name="sud_white_demo_page_by_string">Als Text vorladen</string>
+    <string name="sud_white_demo_page_monitor">Startzeiten und Spielereignisse protokollieren</string>
+    <string name="sud_white_demo_page_performance">Bildrate und Speicherverbrauch protokollieren</string>
+    <string name="sud_white_demo_page_events">Überwachung und Protokoll</string>
     <string name="sud_white_demo_page_logout">Abmelden</string>
     <string name="sud_white_demo_page_example">Beispielspiel starten</string>
-    <string name="sud_white_demo_page_monitor">Spielüberwachung</string>
-    <string name="sud_white_demo_page_performance">Leistungsüberwachung</string>
-    <string name="sud_white_demo_page_events">Ereignisprotokoll</string>
     <string name="sud_white_demo_page_code_failed">Anmeldecode nicht verfügbar · %1$s (%2$d). Zum Wiederholen erneut spielen.</string>
+    <string name="sud_white_demo_page_games">Spieleauswahl</string>
+    <string name="sud_white_demo_page_tools">Demo-Tools</string>
+    <string name="sud_white_demo_page_play">Spielen</string>
+    <string name="sud_white_demo_page_matching">Paare finden</string>
+    <string name="sud_white_demo_page_puzzle">Rätsel</string>
+    <string name="sud_white_demo_page_strategy">Strategie</string>
 </resources>

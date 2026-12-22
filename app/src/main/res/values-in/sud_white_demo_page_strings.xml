@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="sud_white_demo_page_link">Tautan game</string>
-    <string name="sud_white_demo_page_embedded">Gunakan tampilan aplikasi</string>
-    <string name="sud_white_demo_page_custom">Gunakan kapsul Demo</string>
-    <string name="sud_white_demo_page_load">Muat game</string>
     <string name="sud_white_demo_page_more">Demo · Lainnya</string>
     <string name="sud_white_demo_page_close">Tutup</string>
     <string name="sud_white_demo_page_more_title">Menu Demo</string>
@@ -14,14 +10,40 @@
     <string name="sud_white_demo_page_running">Game berjalan</string>
     <string name="sud_white_demo_page_closed">Game ditutup</string>
     <string name="sud_white_demo_page_error">Kesalahan %1$d</string>
+    <string name="sud_white_demo_page_signed_out_error">Belum masuk. Pilih akun terlebih dahulu (kesalahan %1$d)</string>
     <string name="sud_white_demo_page_ids_hint">ID game, pisahkan dengan koma</string>
     <string name="sud_white_demo_page_prefetch">Pramuat game</string>
     <string name="sud_white_demo_page_prefetch_called">%2$s · Pramuat diminta (%1$d)</string>
     <string name="sud_white_demo_page_preload">Tautan pramuat dikirim</string>
+    <string name="sud_white_demo_page_accounts">Akun uji</string>
+    <string name="sud_white_demo_page_account_a">Akun A</string>
+    <string name="sud_white_demo_page_account_b">Akun B</string>
+    <string name="sud_white_demo_page_account_hint">A dan B adalah dua akun terpisah. Anda otomatis masuk saat memulai game.</string>
+    <string name="sud_white_demo_page_signed_out">Anda sudah keluar. Pilih akun agar permintaan masuk dari game tidak dibatalkan.</string>
+    <string name="sud_white_demo_page_launch">Mulai game</string>
+    <string name="sud_white_demo_page_try_game">Mainkan %1$s</string>
+    <string name="sud_white_demo_page_link">Atau tempel tautan game</string>
+    <string name="sud_white_demo_page_load">Buka lewat tautan</string>
+    <string name="sud_white_demo_page_retry">Ulangi inisialisasi</string>
+    <string name="sud_white_demo_page_display">Cara membuka game</string>
+    <string name="sud_white_demo_page_standalone">Layar game terpisah (default)</string>
+    <string name="sud_white_demo_page_standalone_hint">SDK membuat dan mengelola layar game untuk mempercepat integrasi.</string>
+    <string name="sud_white_demo_page_embedded">Sematkan di halaman aplikasi</string>
+    <string name="sud_white_demo_page_embedded_hint">Aplikasi menyediakan wadah View untuk mengatur tata letak game dan interaksi halaman.</string>
+    <string name="sud_white_demo_page_custom">Gunakan menu Demo di kanan atas</string>
+    <string name="sud_white_demo_page_prefetch_hint">Siapkan sumber daya tanpa membuka game. Coba kedua format masukan.</string>
+    <string name="sud_white_demo_page_by_list">Pramuat daftar</string>
+    <string name="sud_white_demo_page_by_string">Pramuat string</string>
+    <string name="sud_white_demo_page_monitor">Catat waktu mulai dan peristiwa game</string>
+    <string name="sud_white_demo_page_performance">Catat laju bingkai dan penggunaan memori</string>
+    <string name="sud_white_demo_page_events">Pemantauan dan log</string>
     <string name="sud_white_demo_page_logout">Keluar</string>
     <string name="sud_white_demo_page_example">Mainkan game contoh</string>
-    <string name="sud_white_demo_page_monitor">Pemantauan game</string>
-    <string name="sud_white_demo_page_performance">Pemantauan performa</string>
-    <string name="sud_white_demo_page_events">Log peristiwa</string>
     <string name="sud_white_demo_page_code_failed">Gagal mendapatkan kode masuk · %1$s (%2$d). Ketuk game untuk mencoba lagi.</string>
+    <string name="sud_white_demo_page_games">Game pilihan</string>
+    <string name="sud_white_demo_page_tools">Alat demo</string>
+    <string name="sud_white_demo_page_play">Main</string>
+    <string name="sud_white_demo_page_matching">Mencocokkan</string>
+    <string name="sud_white_demo_page_puzzle">Teka-teki</string>
+    <string name="sud_white_demo_page_strategy">Strategi</string>
 </resources>

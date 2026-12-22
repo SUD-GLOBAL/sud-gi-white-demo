@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="sud_white_demo_page_link">遊戲連結</string>
-    <string name="sud_white_demo_page_embedded">使用宿主 View 顯示</string>
-    <string name="sud_white_demo_page_custom">使用 Demo 膠囊</string>
-    <string name="sud_white_demo_page_load">載入遊戲</string>
     <string name="sud_white_demo_page_more">Demo · 更多</string>
     <string name="sud_white_demo_page_close">關閉</string>
     <string name="sud_white_demo_page_more_title">Demo 更多選單</string>
@@ -14,14 +10,40 @@
     <string name="sud_white_demo_page_running">遊戲執行中</string>
     <string name="sud_white_demo_page_closed">遊戲已關閉</string>
     <string name="sud_white_demo_page_error">錯誤碼 %1$d</string>
+    <string name="sud_white_demo_page_signed_out_error">尚未登入，請先選擇帳號（錯誤碼 %1$d）</string>
     <string name="sud_white_demo_page_ids_hint">請輸入遊戲 ID，多個請用半形逗號分隔</string>
     <string name="sud_white_demo_page_prefetch">預先載入遊戲</string>
     <string name="sud_white_demo_page_prefetch_called">%2$s · 已要求預先載入 %1$d 個遊戲</string>
     <string name="sud_white_demo_page_preload">已送出預先載入連結</string>
+    <string name="sud_white_demo_page_accounts">測試帳號</string>
+    <string name="sud_white_demo_page_account_a">帳號 A</string>
+    <string name="sud_white_demo_page_account_b">帳號 B</string>
+    <string name="sud_white_demo_page_account_hint">A 和 B 是兩個獨立的測試帳號，進入遊戲時會自動登入。</string>
+    <string name="sud_white_demo_page_signed_out">已登出。請先選擇帳號，否則遊戲的登入要求會被取消。</string>
+    <string name="sud_white_demo_page_launch">啟動遊戲</string>
+    <string name="sud_white_demo_page_try_game">試玩《%1$s》</string>
+    <string name="sud_white_demo_page_link">或貼上遊戲連結</string>
+    <string name="sud_white_demo_page_load">透過連結啟動</string>
+    <string name="sud_white_demo_page_retry">重新初始化</string>
+    <string name="sud_white_demo_page_display">遊戲開啟方式</string>
+    <string name="sud_white_demo_page_standalone">獨立遊戲頁面（預設）</string>
+    <string name="sud_white_demo_page_standalone_hint">由 SDK 建立和管理遊戲頁面，方便快速整合。</string>
+    <string name="sud_white_demo_page_embedded">嵌入應用程式頁面</string>
+    <string name="sud_white_demo_page_embedded_hint">由應用程式提供 View 容器，可自行控制遊戲配置和頁面互動。</string>
+    <string name="sud_white_demo_page_custom">使用 Demo 自訂的右上角選單</string>
+    <string name="sud_white_demo_page_prefetch_hint">只準備資源，不會啟動遊戲。可分別測試兩種參數格式。</string>
+    <string name="sud_white_demo_page_by_list">用清單預載</string>
+    <string name="sud_white_demo_page_by_string">用字串預載</string>
+    <string name="sud_white_demo_page_monitor">記錄啟動時間與遊戲事件</string>
+    <string name="sud_white_demo_page_performance">記錄影格率與記憶體用量</string>
+    <string name="sud_white_demo_page_events">監控與記錄</string>
     <string name="sud_white_demo_page_logout">登出</string>
     <string name="sud_white_demo_page_example">開啟範例遊戲</string>
-    <string name="sud_white_demo_page_monitor">遊戲監控</string>
-    <string name="sud_white_demo_page_performance">效能監控</string>
-    <string name="sud_white_demo_page_events">事件記錄</string>
     <string name="sud_white_demo_page_code_failed">取得授權碼失敗 · %1$s（%2$d），請重新點選遊戲</string>
+    <string name="sud_white_demo_page_games">精選遊戲</string>
+    <string name="sud_white_demo_page_tools">偵錯工具</string>
+    <string name="sud_white_demo_page_play">開玩</string>
+    <string name="sud_white_demo_page_matching">休閒消除</string>
+    <string name="sud_white_demo_page_puzzle">休閒益智</string>
+    <string name="sud_white_demo_page_strategy">闖關策略</string>
 </resources>

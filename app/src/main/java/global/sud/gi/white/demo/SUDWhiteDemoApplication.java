@@ -7,9 +7,9 @@ import global.sud.gi.white.demohost.SUDGIWhiteDemoHost;
 public class SUDWhiteDemoApplication extends Application {
     private static final String PRO_ENDPOINT = "https://cn-app.sudbiz.cloud";
     private static final String CHANNEL = "whitedemo";
-    private static final String SAMPLE_GAME = "2112838196121112577";
+    private static final String SAMPLE_GAME = "2095040012082130945";
     private static final boolean ACCEPT_EXTERNAL_LINKS = false;
-    private static final boolean CHANNEL_VERIFIES_IDENTITY = false;
+    private static final boolean CHANNEL_VERIFIES_IDENTITY = true;
 
     @Override
     public void onCreate() {

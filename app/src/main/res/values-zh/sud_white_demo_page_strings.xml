@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="sud_white_demo_page_link">游戏链接</string>
-    <string name="sud_white_demo_page_embedded">宿主 View 渲染</string>
-    <string name="sud_white_demo_page_custom">使用 Demo 胶囊</string>
-    <string name="sud_white_demo_page_load">加载游戏</string>
     <string name="sud_white_demo_page_more">Demo · 更多</string>
     <string name="sud_white_demo_page_close">关闭</string>
     <string name="sud_white_demo_page_more_title">Demo 更多面板</string>
@@ -14,14 +10,40 @@
     <string name="sud_white_demo_page_running">游戏运行中</string>
     <string name="sud_white_demo_page_closed">游戏已关闭</string>
     <string name="sud_white_demo_page_error">错误码 %1$d</string>
+    <string name="sud_white_demo_page_signed_out_error">未登录，请先选账号（错误码 %1$d）</string>
     <string name="sud_white_demo_page_ids_hint">请输入游戏 ID，多个用英文逗号分隔</string>
     <string name="sud_white_demo_page_prefetch">预加载游戏</string>
     <string name="sud_white_demo_page_prefetch_called">%2$s · 已调用预加载（%1$d 个游戏）</string>
     <string name="sud_white_demo_page_preload">已提交预加载链接</string>
+    <string name="sud_white_demo_page_accounts">测试账号</string>
+    <string name="sud_white_demo_page_account_a">账号 A</string>
+    <string name="sud_white_demo_page_account_b">账号 B</string>
+    <string name="sud_white_demo_page_account_hint">两个账号相互独立，启动游戏时自动登录。</string>
+    <string name="sud_white_demo_page_signed_out">已退出登录。请先选账号，再启动游戏。</string>
+    <string name="sud_white_demo_page_launch">启动游戏</string>
+    <string name="sud_white_demo_page_try_game">试玩《%1$s》</string>
+    <string name="sud_white_demo_page_link">或粘贴游戏链接</string>
+    <string name="sud_white_demo_page_load">通过链接启动</string>
+    <string name="sud_white_demo_page_retry">重新初始化</string>
+    <string name="sud_white_demo_page_display">游戏打开方式</string>
+    <string name="sud_white_demo_page_standalone">独立游戏页面（默认）</string>
+    <string name="sud_white_demo_page_standalone_hint">由 SDK 创建和管理游戏页面，适合快速接入。</string>
+    <string name="sud_white_demo_page_embedded">嵌入应用页面</string>
+    <string name="sud_white_demo_page_embedded_hint">由接入方提供 View 容器，可自行控制游戏布局和页面交互。</string>
+    <string name="sud_white_demo_page_custom">将右上角菜单换成 Demo 菜单</string>
+    <string name="sud_white_demo_page_prefetch_hint">两种方式都只准备资源，不会打开游戏。</string>
+    <string name="sud_white_demo_page_by_list">用列表预加载</string>
+    <string name="sud_white_demo_page_by_string">用字符串预加载</string>
+    <string name="sud_white_demo_page_monitor">记录启动耗时和游戏事件</string>
+    <string name="sud_white_demo_page_performance">记录帧率和内存占用</string>
+    <string name="sud_white_demo_page_events">监控与日志</string>
     <string name="sud_white_demo_page_logout">退出登录</string>
     <string name="sud_white_demo_page_example">打开示例游戏</string>
-    <string name="sud_white_demo_page_monitor">游戏监控</string>
-    <string name="sud_white_demo_page_performance">性能监控</string>
-    <string name="sud_white_demo_page_events">事件记录</string>
     <string name="sud_white_demo_page_code_failed">取码失败 · %1$s（%2$d），请重新点击游戏</string>
+    <string name="sud_white_demo_page_games">精选游戏</string>
+    <string name="sud_white_demo_page_tools">调试工具</string>
+    <string name="sud_white_demo_page_play">开玩</string>
+    <string name="sud_white_demo_page_matching">休闲消除</string>
+    <string name="sud_white_demo_page_puzzle">休闲益智</string>
+    <string name="sud_white_demo_page_strategy">闯关策略</string>
 </resources>

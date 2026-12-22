@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="sud_white_demo_page_link">Pautan permainan</string>
-    <string name="sud_white_demo_page_embedded">Gunakan paparan hos</string>
-    <string name="sud_white_demo_page_custom">Gunakan kapsul Demo</string>
-    <string name="sud_white_demo_page_load">Muatkan permainan</string>
     <string name="sud_white_demo_page_more">Demo · Lagi</string>
     <string name="sud_white_demo_page_close">Tutup</string>
     <string name="sud_white_demo_page_more_title">Menu Demo</string>
@@ -14,14 +10,40 @@
     <string name="sud_white_demo_page_running">Permainan berjalan</string>
     <string name="sud_white_demo_page_closed">Permainan ditutup</string>
     <string name="sud_white_demo_page_error">Ralat %1$d</string>
+    <string name="sud_white_demo_page_signed_out_error">Belum log masuk. Pilih akaun dahulu (ralat %1$d)</string>
     <string name="sud_white_demo_page_ids_hint">ID permainan, pisahkan dengan koma</string>
     <string name="sud_white_demo_page_prefetch">Pramuat permainan</string>
     <string name="sud_white_demo_page_prefetch_called">%2$s · Pramuat diminta (%1$d)</string>
     <string name="sud_white_demo_page_preload">Pautan pramuat dihantar</string>
+    <string name="sud_white_demo_page_accounts">Akaun ujian</string>
+    <string name="sud_white_demo_page_account_a">Akaun A</string>
+    <string name="sud_white_demo_page_account_b">Akaun B</string>
+    <string name="sud_white_demo_page_account_hint">A dan B ialah dua akaun berasingan. Anda akan dilog masuk secara automatik apabila permainan bermula.</string>
+    <string name="sud_white_demo_page_signed_out">Anda telah log keluar. Pilih akaun supaya permintaan log masuk permainan tidak dibatalkan.</string>
+    <string name="sud_white_demo_page_launch">Mulakan permainan</string>
+    <string name="sud_white_demo_page_try_game">Main %1$s</string>
+    <string name="sud_white_demo_page_link">Atau tampal pautan permainan</string>
+    <string name="sud_white_demo_page_load">Buka melalui pautan</string>
+    <string name="sud_white_demo_page_retry">Cuba mulakan semula</string>
+    <string name="sud_white_demo_page_display">Cara membuka permainan</string>
+    <string name="sud_white_demo_page_standalone">Skrin permainan berasingan (lalai)</string>
+    <string name="sud_white_demo_page_standalone_hint">SDK mencipta dan mengurus skrin permainan untuk integrasi pantas.</string>
+    <string name="sud_white_demo_page_embedded">Benamkan dalam halaman aplikasi</string>
+    <string name="sud_white_demo_page_embedded_hint">Aplikasi menyediakan bekas View untuk mengawal susun atur permainan dan interaksi pada halaman.</string>
+    <string name="sud_white_demo_page_custom">Gunakan menu Demo di kanan atas</string>
+    <string name="sud_white_demo_page_prefetch_hint">Sediakan sumber tanpa memulakan permainan. Cuba kedua-dua format input.</string>
+    <string name="sud_white_demo_page_by_list">Pramuat senarai</string>
+    <string name="sud_white_demo_page_by_string">Pramuat rentetan</string>
+    <string name="sud_white_demo_page_monitor">Rekod masa mula dan peristiwa permainan</string>
+    <string name="sud_white_demo_page_performance">Rekod kadar bingkai dan penggunaan memori</string>
+    <string name="sud_white_demo_page_events">Pemantauan dan log</string>
     <string name="sud_white_demo_page_logout">Log keluar</string>
     <string name="sud_white_demo_page_example">Main permainan contoh</string>
-    <string name="sud_white_demo_page_monitor">Pemantauan permainan</string>
-    <string name="sud_white_demo_page_performance">Pemantauan prestasi</string>
-    <string name="sud_white_demo_page_events">Log peristiwa</string>
     <string name="sud_white_demo_page_code_failed">Gagal mendapatkan kod log masuk · %1$s (%2$d). Ketik permainan untuk cuba lagi.</string>
+    <string name="sud_white_demo_page_games">Permainan pilihan</string>
+    <string name="sud_white_demo_page_tools">Alat demo</string>
+    <string name="sud_white_demo_page_play">Main</string>
+    <string name="sud_white_demo_page_matching">Padanan</string>
+    <string name="sud_white_demo_page_puzzle">Teka-teki</string>
+    <string name="sud_white_demo_page_strategy">Strategi</string>
 </resources>
