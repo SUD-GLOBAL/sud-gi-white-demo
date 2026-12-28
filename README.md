@@ -190,3 +190,11 @@ adb -s "$ANDROID_SERIAL" shell "am start -W -a android.intent.action.VIEW -c and
 adb -s "$ANDROID_SERIAL" shell "am start -W -a android.intent.action.VIEW -c android.intent.category.BROWSABLE -p global.sud.gi.white.demo -d 'https://app.sud.link/whitedemo/white/1056789'"
 adb -s "$ANDROID_SERIAL" shell "am start -W -a android.intent.action.VIEW -c android.intent.category.BROWSABLE -d 'https://app.sud.link/whitedemo/white/1056789'"
 ```
+## 界面说明
+
+当前有两个页面给到宿主，一个是"精选页面"，一个调试工具页面
+
+| 界面名称 | 说明 | 截图 |
+| --- | --- | --- |
+| 精选页面 | 页面会加载四个线上游戏进行展示，<br>宿主可以通过这个页面启动真实线上游戏进行测试 | ![精选页面](assets/demo-app-page1.jpg) |
+| 调试工具页面 | 展示相关调试能力 | ![调试工具页面](assets/demo-app-page2.jpg) |
